@@ -1,10 +1,12 @@
 # Codex Atelier
 
-[下载 Windows x64 版](https://github.com/YizFFeng/CodexAtelier/releases/latest) · [六套新作预览](docs/volume-2.png) · [个人非商业许可](LICENSE)
-
-允许非商业使用和修改。分发改版须署名、采用相同许可并提供完整对应源码。
+[YizFFeng](https://github.com/YizFFeng)　/　[桌面个性化](https://github.com/YizFFeng#桌面个性化) · [仅限非商业使用](LICENSE)
 
 Windows 上的非官方 Codex 风景主题伴随程序。12 套原创插画可在对话窗口内切换，主对话区与左侧栏的动画可以分别关闭。主题、透明度、画面裁切和动效设置保存在本机。
+
+[插画预览](docs/volume-2.png) · [下载 Windows x64 预览版](https://github.com/YizFFeng/CodexAtelier/releases/latest) · [安全说明](SECURITY.md)
+
+> 非官方、未签名的预览版。当前仅适配 Microsoft Store 的 OpenAI.Codex 26.1218.6710.0 浅色模式。只想看插画时，可下载发行页的 `Atelier-Vol2.html` 单独打开。
 
 ![模拟对话页中的樱语春和与选景面板](docs/preview.png)
 
@@ -67,3 +69,9 @@ python tests/renderer.py
 [维护与验收](docs/maintenance.md) · [来源与发布说明](NOTICE.md)
 
 本项目独立开发，与 OpenAI 没有隶属或背书关系。
+
+## 许可与第三方组件
+
+[个人非商业许可](LICENSE)
+
+允许非商业使用和修改。分发改版须署名、采用相同许可并提供完整对应源码。

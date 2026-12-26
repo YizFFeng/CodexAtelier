@@ -10,7 +10,7 @@
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <DebugType>none</DebugType>
     <Deterministic>true</Deterministic>
-    <Version>0.2.0</Version>
+    <Version>0.2.1</Version>
     <Description>Local Windows companion for the Codex desktop app</Description>
     <Company>Codex Atelier contributors</Company>
   </PropertyGroup>

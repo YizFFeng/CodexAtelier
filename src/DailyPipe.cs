@@ -41,10 +41,12 @@ sealed class DailyPipe : IDisposable
         JsonSerializer.Serialize(file, data, new JsonSerializerOptions { WriteIndented = true }); file.Flush(true);
     }
     internal static string[] Flags(long input,long output) => ["--remote-debugging-pipe",$"--remote-debugging-io-pipes={input},{output}"];
-    internal static void CheckEnvironment()
+    internal static void CheckEnvironment() => CheckEnvironment(Environment.GetEnvironmentVariable);
+    internal static void CheckEnvironment(Func<string,string?> read)
     {
-        foreach(var name in new[]{"CODEX_ELECTRON_USER_DATA_PATH","CODEX_HOME","ELECTRON_RUN_AS_NODE","ELECTRON_EXTRA_LAUNCH_ARGS","NODE_OPTIONS"})
-            Gate.Check(string.IsNullOrWhiteSpace(Environment.GetEnvironmentVariable(name)), "存在自定义启动环境 "+name+"，请从资源管理器启动");
+        // CreateProcessW inherits CODEX_HOME unchanged. Never open or log that directory.
+        foreach(var name in new[]{"CODEX_ELECTRON_USER_DATA_PATH","ELECTRON_RUN_AS_NODE","ELECTRON_EXTRA_LAUNCH_ARGS","NODE_OPTIONS"})
+            Gate.Check(string.IsNullOrWhiteSpace(read(name)), "存在自定义启动环境 "+name+"，请从资源管理器启动");
     }
     internal void Start(Dictionary<string, string> hashes)
     {

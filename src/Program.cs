@@ -5,6 +5,14 @@ static class Program
     static void Test()
     {
         Bundle.Check();
+        DailyPipe.CheckEnvironment(_ => null);
+        DailyPipe.CheckEnvironment(key => key == "CODEX_HOME" ? @"X:\自定义 目录\CodexHome" : null);
+        foreach(var blocked in new[]{"CODEX_ELECTRON_USER_DATA_PATH","ELECTRON_RUN_AS_NODE","ELECTRON_EXTRA_LAUNCH_ARGS","NODE_OPTIONS"})
+        {
+            try { DailyPipe.CheckEnvironment(key => key == blocked || key == "CODEX_HOME" ? "test" : null); }
+            catch(Gate e) when(e.Message.Contains(blocked, StringComparison.Ordinal)) { continue; }
+            throw new Gate("启动环境检查失败 "+blocked);
+        }
         Gate.Check(Bundle.Stage(0).Contains("image/webp") && Bundle.Stage(Bundle.Count-1).Contains("image/webp"),"插画载入失败");
         Gate.Check(Endpoint.LocalPage("app://-/index.html") && Endpoint.LocalPage("app://-/local/abc-1"),"入口测试失败");
         foreach(var url in new[]{"https://example.org/","app://example.org/","app://-/avatar-overlay","app://-/pet-overlay","app://-/../index.html","app://-/login","app://user@-/","app://-/index.html#x"})

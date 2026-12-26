@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <Version>0.2.0</Version>
+    <Description>Local Windows companion for the Codex desktop app</Description>
+    <Company>Codex Atelier contributors</Company>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ui\*.js;ui\*.css;scenes\*.json;scenes\*.webp" LogicalName="%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

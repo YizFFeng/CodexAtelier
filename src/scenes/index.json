@@ -1,0 +1,158 @@
+[
+  {
+    "name": "暖日冬阳",
+    "id": "5c03d7b1-bbce-5ff6-8603-a88c0ede3ba3",
+    "palette": {
+      "background": "#F6F3EC",
+      "panel": "#FBF9F4",
+      "accent": "#D18B38",
+      "text": "#292A2D",
+      "muted": "#6b6964",
+      "border": "#d5d3cd"
+    },
+    "sha256": "e0e4503942c35374cacd8f4af62484079fdb04ef4990c7854e0b2b7c7b00d85b"
+  },
+  {
+    "name": "云海晴空",
+    "id": "fe964864-f084-5d5b-a7ed-83070f74cca6",
+    "palette": {
+      "background": "#F3F7FC",
+      "panel": "#FFFFFF",
+      "accent": "#347FCA",
+      "text": "#25364B",
+      "muted": "#5d6b7e",
+      "border": "#d2d8e0"
+    },
+    "sha256": "d14aefd72473dbad10f690aed60ca6afc96cb9baddb9a5348e1476acc4237b27"
+  },
+  {
+    "name": "森屿书院",
+    "id": "23e164eb-b03d-52c3-bd94-8d04488bfbc8",
+    "palette": {
+      "background": "#F3F6F0",
+      "panel": "#FBFCF8",
+      "accent": "#4F8654",
+      "text": "#293A30",
+      "muted": "#606b61",
+      "border": "#d3d8d1"
+    },
+    "sha256": "09c790197d437d795d9d0ed3ef619d883285b18d0c1117daa026cc413faffc3d"
+  },
+  {
+    "name": "晨曦紫雾",
+    "id": "72c199db-a3ae-5f37-8943-7072c102b972",
+    "palette": {
+      "background": "#F6F3FA",
+      "panel": "#FCFAFF",
+      "accent": "#8A65B8",
+      "text": "#302B3B",
+      "muted": "#6d6478",
+      "border": "#d6d3db"
+    },
+    "sha256": "d146a2f3fc8d002d7bd6013491aa7ac93639a9ec48037a66dac879401e4fa474"
+  },
+  {
+    "name": "云墨雅白",
+    "id": "73d3503e-0c7e-5def-a4ec-6dce6f0d49e5",
+    "palette": {
+      "background": "#F3F5F7",
+      "panel": "#FFFFFF",
+      "accent": "#526D85",
+      "text": "#28323B",
+      "muted": "#606972",
+      "border": "#d3d6d9"
+    },
+    "sha256": "f3b1048afdb7f66bec42448e57bd29efc67a2d3fe260f85f4ca20023ae810689"
+  },
+  {
+    "name": "樱语春和",
+    "id": "712a1628-fc69-5393-ba95-a5d42bd16204",
+    "palette": {
+      "background": "#FBF3F4",
+      "panel": "#FFFAFA",
+      "accent": "#D46F8A",
+      "text": "#392D31",
+      "muted": "#75646a",
+      "border": "#dcd3d5"
+    },
+    "sha256": "385e20b3e538b0344725979c4fd5567ef8b4fd3a7152b4614c3ef8b67ff7fb2f"
+  },
+  {
+    "name": "霓虹雨巷",
+    "id": "451a3fab-efd0-519a-bb0b-b6a1ff80b73f",
+    "palette": {
+      "accent": "#AC3974",
+      "background": "#F3EEFA",
+      "panel": "#FCF8FF",
+      "text": "#302346",
+      "muted": "#695E80",
+      "border": "#E0D5ED"
+    },
+    "sha256": "a21ca043875efebc06809f145b0d691a75cc3c0068994e82afce0a6ec9ed2ffd"
+  },
+  {
+    "name": "鲸游深海",
+    "id": "61790e3f-dd02-581f-a278-7211d0c1329f",
+    "palette": {
+      "accent": "#007D96",
+      "background": "#E8F6FB",
+      "panel": "#F5FCFF",
+      "text": "#16344B",
+      "muted": "#466F85",
+      "border": "#C4DFEB"
+    },
+    "sha256": "d481f9c3ed451e86be8d55b2657071e3adb3ec8947c11cb25eb0b707302f5b1c"
+  },
+  {
+    "name": "麦浪风车",
+    "id": "c90b0d34-3d0b-5fa3-86bb-85842b91f0ee",
+    "palette": {
+      "accent": "#A96019",
+      "background": "#FFF7E1",
+      "panel": "#FFFDF3",
+      "text": "#423524",
+      "muted": "#746144",
+      "border": "#E9DABD"
+    },
+    "sha256": "cf1e731986eeb38e16029880f23cfb3e7d04d096c9f64926b38f16de7f6b2e43"
+  },
+  {
+    "name": "长安灯会",
+    "id": "b23882b6-f803-5cac-b0c5-3eb16160166d",
+    "palette": {
+      "accent": "#B13A2A",
+      "background": "#FFF0E6",
+      "panel": "#FFFAF4",
+      "text": "#452426",
+      "muted": "#805758",
+      "border": "#EECFC3"
+    },
+    "sha256": "127edd7968427a5e39d8e14057da563fc8048442f11f6afcfee76e874c1f9869"
+  },
+  {
+    "name": "环星远航",
+    "id": "ebe0f3ac-3555-560d-854d-27ffe7885213",
+    "palette": {
+      "accent": "#6951B4",
+      "background": "#F1F0FF",
+      "panel": "#FAF9FF",
+      "text": "#272747",
+      "muted": "#615D82",
+      "border": "#D9D4EE"
+    },
+    "sha256": "2c47d7aaa0b02d7c48ae35c91ef6faf3f180c6c2c4a08487bd14a9893c35a6d1"
+  },
+  {
+    "name": "柠檬汽水",
+    "id": "32e2734e-19ab-51ca-a03f-cc7b0955981d",
+    "palette": {
+      "accent": "#147C69",
+      "background": "#EAF9EE",
+      "panel": "#F9FFF5",
+      "text": "#243F39",
+      "muted": "#507469",
+      "border": "#C6E8DA"
+    },
+    "sha256": "04afbe816234f5b2c62e169de8b17f9d3444f0e55bce4515e68e94697a34eaed"
+  }
+]

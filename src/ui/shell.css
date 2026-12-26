@@ -1,0 +1,41 @@
+html[data-atelier] {
+  --app-color-background-surface:var(--atelier-background)!important;
+  --app-color-background-surface-under:var(--atelier-panel)!important;
+  --app-color-background-card:var(--atelier-panel)!important;
+  --app-color-border:var(--atelier-border)!important;
+  --app-color-border-focus:var(--atelier-accent)!important;
+  --app-color-text-foreground:var(--atelier-text)!important;
+  --app-color-text-foreground-secondary:var(--atelier-muted)!important;
+  --color-text-foreground:var(--atelier-text)!important;
+  --color-text-foreground-secondary:var(--atelier-muted)!important;
+  --color-text-link:var(--atelier-accent)!important;
+  --color-token-text-primary:var(--atelier-text)!important;
+  --color-token-text-secondary:var(--atelier-muted)!important;
+  --color-background-primary:var(--atelier-background)!important;
+  --color-background-secondary:var(--atelier-panel)!important;
+  --color-accent:var(--atelier-accent)!important;
+}
+html[data-atelier] body {background:var(--atelier-background)!important;color:var(--atelier-text)}
+html[data-atelier] main[data-atelier-motion] {
+  background:var(--atelier-chat-art)!important;
+  isolation:isolate!important;overflow:clip!important;
+}
+html[data-atelier] :is(main[data-atelier-motion="relative"],aside[data-atelier-rail="relative"]){position:relative!important}
+html[data-atelier] main[data-atelier-motion] :is([data-app-shell-main-pane],[data-app-action-timeline-scroll],[data-app-shell-main-content-top-fade],.app-shell-main-content-top-fade,header[data-app-shell-header-edge-scroll]) {background:transparent!important}
+html[data-atelier] aside.app-shell-left-panel {
+  background-color:var(--atelier-panel)!important;
+  color:var(--atelier-text);border-color:var(--atelier-border)!important
+}
+html[data-atelier] aside.app-shell-left-panel :is(nav,[data-sidebar-navigation-root]) {background:transparent!important}
+html[data-atelier] aside.app-shell-left-panel [aria-current="page"] {background-color:color-mix(in srgb,var(--atelier-accent) 13%,var(--atelier-panel))!important}
+html[data-atelier] :is(.composer-surface-chrome,[data-composer-surface-variant][data-composer-radius-variant],[class*="_ComposerLayoutRoot_"]) {
+  background:var(--atelier-panel)!important;
+  box-shadow:0 0 0 1px var(--atelier-border),0 4px 18px #28243c08!important;
+}
+html[data-atelier] [data-code-block] {background-color:var(--atelier-panel);border-color:var(--atelier-border)}
+html[data-atelier] :is([data-markdown-text-style],[data-turn-response]) a {color:color-mix(in srgb,var(--atelier-text) 27%,var(--atelier-accent))!important}
+html[data-atelier] :is([data-window-titlebar],[class*="_ApplicationMenuTopBar_"]) {
+  background:linear-gradient(#ffffff99,#ffffff99),var(--atelier-image) center 8% / cover no-repeat!important;
+}
+html[data-atelier] :is([data-sidebar-nav-list],[data-app-action-timeline-scroll]) {scrollbar-color:color-mix(in srgb,var(--atelier-muted) 40%, transparent) transparent}
+html[data-atelier] ::selection {background:color-mix(in srgb,var(--atelier-accent) 32%,transparent)}
